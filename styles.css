@@ -1,0 +1,206 @@
+/* Estilo profesional y vistoso para Dulceria Mary */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #fffbe6 0%, #ffe0b2 100%);
+}
+
+header {
+    background: linear-gradient(90deg, #ff9800 60%, #ffd54f 100%);
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px #ffd180;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: 18px;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    padding: 0;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+}
+
+.search {
+    margin-left: 24px;
+    flex: 1;
+}
+
+.search input {
+    width: 90%;
+    padding: 10px 16px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    border: 1px solid #ffd180;
+    background: #fffde7;
+    box-shadow: 0 1px 4px #ffe0b2;
+}
+
+nav {
+    margin-left: auto;
+    display: flex;
+    gap: 12px; /* Menos espacio entre enlaces */
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95em; /* Más pequeño */
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background: #fffde7;
+    color: #ff9800;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 32px;
+    gap: 32px;
+    justify-content: center;
+}
+
+.product {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px #ffd180;
+    width: 220px;
+    padding: 18px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+.product:hover {
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 0 8px 24px #ffb74d;
+}
+
+.product img {
+    width: 150px;
+    height: 150px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px #ffe0b2;
+    margin-bottom: 10px;
+    background: #fffde7;
+}
+
+.product-title {
+    font-size: 1.15em;
+    margin: 10px 0 4px 0;
+    font-weight: bold;
+    color: #ff9800;
+    text-align: center;
+}
+
+.product-price {
+    color: #00a650;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.buy-btn {
+    background: linear-gradient(90deg, #ffe600 60%, #ffd54f 100%);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    box-shadow: 0 2px 8px #ffe0b2;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.buy-btn:hover {
+    background: #ff9800;
+    color: #fff;
+    transform: scale(1.07);
+}
+
+.carousel-inner img {
+    border-radius: 18px;
+    box-shadow: 0 4px 16px #ffd180;
+}
+
+.modal-content {
+    border-radius: 16px;
+    box-shadow: 0 4px 24px #ffd180;
+}
+
+.modal-header, .modal-footer {
+    background: #fffde7;
+    border-radius: 16px 16px 0 0;
+}
+
+.modal-title {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.btn-warning {
+    background: linear-gradient(90deg, #ffe600 60%, #ffd54f 100%);
+    color: #333;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    box-shadow: 0 2px 8px #ffe0b2;
+}
+
+.btn-warning:hover {
+    background: #ff9800;
+    color: #fff;
+}
+
+.btn-danger {
+    background: #ff5252;
+    border: none;
+}
+
+.list-group-item {
+    background: #fffde7;
+    border: none;
+    font-size: 1em;
+}
+
+img{
+    height: 400px;
+    width: 100px;
+    padding: 50px;
+    margin: 50px;
+
+}
+
+@media (max-width: 900px) {
+    .products {
+        gap: 18px;
+        padding: 12px;
+    }
+    .product {
+        width: 160px;
+        padding: 10px 6px;
+    }
+    .product img {
+        width: 100px;
+        height: 100px;
+    }
+}
